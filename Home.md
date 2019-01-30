@@ -1,4 +1,6 @@
 Welcome to the IMS-NOIDA wiki!
+
+``
 import re
 from robobrowser import RoboBrowser
 from bs4 import BeautifulSoup as bs
@@ -42,4 +44,4 @@ endindex=str(divs).index('</ul>')
 #for d in range(strtindex,endindex):
 print(divs[strtindex:endindex])
 
-
+``
